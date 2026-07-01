@@ -1,0 +1,232 @@
+.contact{
+    width:100%;
+    min-height:100vh;
+    background:#08111f;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:100px 8%;
+}
+
+.contact-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.contact-heading h4{
+    color:#38bdf8;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.contact-heading h2{
+    color:#fff;
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.contact-heading p{
+    color:#94a3b8;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.contact-card{
+    width:100%;
+    max-width:720px;
+    background:#111827;
+    padding:45px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 0 30px rgba(56,189,248,.15);
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    border-color:#38bdf8;
+}
+
+.contact-card h3{
+    color:#fff;
+    text-align:center;
+    font-size:34px;
+}
+
+.role{
+    text-align:center;
+    color:#38bdf8;
+    margin:15px 0 40px;
+    font-size:18px;
+}
+
+.contact-details{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.contact-item span{
+    font-size:24px;
+    min-width:30px;
+}
+
+.contact-item a,
+.contact-item p{
+    color:#cbd5e1;
+    text-decoration:none;
+    transition:.3s;
+    word-break:break-word;
+}
+
+.contact-item a:hover{
+    color:#38bdf8;
+}
+
+.resume-download{
+    display:block;
+    width:240px;
+    margin:45px auto 0;
+    text-align:center;
+    text-decoration:none;
+    background:#38bdf8;
+    color:#08111f;
+    padding:15px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.resume-download:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(56,189,248,.35);
+}
+
+/* ================== 1200px ================== */
+
+@media(max-width:1200px){
+
+.contact{
+    padding:90px 6%;
+}
+
+}
+
+/* ================== 992px ================== */
+
+@media(max-width:992px){
+
+.contact{
+    padding:80px 6%;
+}
+
+.contact-heading h2{
+    font-size:40px;
+}
+
+.contact-card{
+    max-width:650px;
+}
+
+}
+
+/* ================== 768px ================== */
+
+@media(max-width:768px){
+
+.contact{
+    padding:70px 5%;
+}
+
+.contact-heading{
+    margin-bottom:45px;
+}
+
+.contact-heading h2{
+    font-size:34px;
+}
+
+.contact-heading p{
+    font-size:16px;
+}
+
+.contact-card{
+    padding:30px 25px;
+}
+
+.contact-card h3{
+    font-size:28px;
+}
+
+.role{
+    margin-bottom:30px;
+}
+
+.contact-item{
+    align-items:flex-start;
+    gap:14px;
+}
+
+.resume-download{
+    width:100%;
+}
+
+}
+
+/* ================== 480px ================== */
+
+@media(max-width:480px){
+
+.contact{
+    padding:60px 20px;
+}
+
+.contact-heading h2{
+    font-size:28px;
+}
+
+.contact-heading p{
+    font-size:15px;
+}
+
+.contact-card{
+    padding:22px 18px;
+}
+
+.contact-card h3{
+    font-size:24px;
+}
+
+.role{
+    font-size:16px;
+}
+
+.contact-item{
+    flex-direction:column;
+    gap:8px;
+}
+
+.contact-item span{
+    font-size:22px;
+}
+
+.contact-item a,
+.contact-item p{
+    font-size:14px;
+}
+
+.resume-download{
+    font-size:15px;
+    padding:14px;
+}
+
+}

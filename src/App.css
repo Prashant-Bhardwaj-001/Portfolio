@@ -1,0 +1,105 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Smooth Scroll */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* Body */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#08111f;
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Images */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+}
+
+/* Buttons */
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+    cursor:pointer;
+}
+
+/* Selection */
+
+::selection{
+
+    background:#38bdf8;
+
+    color:#08111f;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#38bdf8;
+
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#0ea5e9;
+}
+
+/* Section Spacing */
+
+section{
+
+    width:100%;
+}
+
+/* Container */
+
+.container{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+}

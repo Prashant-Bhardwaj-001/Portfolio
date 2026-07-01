@@ -1,0 +1,292 @@
+.projects{
+    width:100%;
+    min-height:100vh;
+    background:#08111f;
+    padding:100px 8%;
+}
+
+.project-heading{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.project-heading h4{
+    color:#38bdf8;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.project-heading h2{
+    color:#fff;
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.project-heading p{
+    color:#94a3b8;
+    max-width:750px;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.project-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    margin-bottom:120px;
+}
+
+.project-card.reverse{
+    flex-direction:row-reverse;
+}
+
+.project-image{
+    flex:1;
+    border-radius:20px;
+    overflow:hidden;
+    border:2px solid rgba(56,189,248,.25);
+    transition:.4s;
+}
+
+.project-image img{
+    width:100%;
+    display:block;
+    transition:.4s;
+}
+
+.project-image:hover img{
+    transform:scale(1.05);
+}
+
+.project-image:hover{
+    box-shadow:0 0 30px rgba(56,189,248,.35);
+}
+
+.project-content{
+    flex:1;
+}
+
+.featured{
+    display:inline-block;
+    background:#38bdf8;
+    color:#08111f;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.project-content h2{
+    color:#fff;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.project-content p{
+    color:#b6c2d1;
+    line-height:1.8;
+    margin-bottom:30px;
+    font-size:17px;
+}
+
+.features,
+.tech-stack{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.features span{
+    background:#111827;
+    color:#38bdf8;
+    padding:10px 18px;
+    border-radius:30px;
+    border:1px solid rgba(56,189,248,.15);
+    transition:.3s;
+    font-size:14px;
+}
+
+.features span:hover{
+    background:#38bdf8;
+    color:#08111f;
+}
+
+.tech-stack span{
+    background:#1e293b;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:30px;
+    transition:.3s;
+    font-size:14px;
+}
+
+.tech-stack span:hover{
+    background:#22c55e;
+}
+
+.buttons{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.github-btn,
+.live-btn{
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:35px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.github-btn{
+    background:#38bdf8;
+    color:#08111f;
+}
+
+.github-btn:hover{
+    transform:translateY(-5px);
+}
+
+.live-btn{
+    border:2px solid #38bdf8;
+    color:#fff;
+}
+
+.live-btn:hover{
+    background:#38bdf8;
+    color:#08111f;
+}
+
+/* ================= 1200px ================= */
+
+@media(max-width:1200px){
+
+.projects{
+    padding:90px 6%;
+}
+
+.project-content h2{
+    font-size:36px;
+}
+
+}
+
+/* ================= 992px ================= */
+
+@media(max-width:992px){
+
+.projects{
+    padding:80px 6%;
+}
+
+.project-card,
+.project-card.reverse{
+    flex-direction:column;
+    text-align:center;
+}
+
+.project-content{
+    width:100%;
+}
+
+.project-image{
+    width:100%;
+}
+
+.project-heading h2{
+    font-size:38px;
+}
+
+.project-content h2{
+    font-size:32px;
+}
+
+.features,
+.tech-stack,
+.buttons{
+    justify-content:center;
+}
+
+}
+
+/* ================= 768px ================= */
+
+@media(max-width:768px){
+
+.projects{
+    padding:70px 5%;
+}
+
+.project-heading{
+    margin-bottom:60px;
+}
+
+.project-heading h2{
+    font-size:32px;
+}
+
+.project-content h2{
+    font-size:28px;
+}
+
+.project-content p{
+    font-size:16px;
+}
+
+.buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.github-btn,
+.live-btn{
+    width:100%;
+    max-width:260px;
+    text-align:center;
+}
+
+.features span,
+.tech-stack span{
+    font-size:13px;
+    padding:9px 14px;
+}
+
+}
+
+/* ================= 480px ================= */
+
+@media(max-width:480px){
+
+.projects{
+    padding:60px 20px;
+}
+
+.project-heading h2{
+    font-size:28px;
+}
+
+.project-content h2{
+    font-size:24px;
+}
+
+.project-content p{
+    font-size:15px;
+}
+
+.features,
+.tech-stack{
+    justify-content:center;
+}
+
+.features span,
+.tech-stack span{
+    font-size:12px;
+    padding:8px 12px;
+}
+
+}
